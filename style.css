@@ -52,4 +52,4 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
 footer p { margin: 4px 0; }
 @media (max-width: 480px) { h1 { font-size: 34px; } .hero img { width: 68px; height: 68px; } }
 
-body::before { content: ""; display: block; height: 6px; background: #F2B705; }
+body::before { content: ""; display: block; height: 6px; background: #C1272D; }
